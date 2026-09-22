@@ -2,6 +2,8 @@
 # Python
 venv/
 venv311/
+.venv/
+**/__pycache__/
 __pycache__/
 *.pyc
 *.pyo
@@ -15,6 +17,16 @@ build/
 *.whl
 *.egg-info/
 .eggs/
+
+# Local environment / generated outputs
+.env
+.env.*
+data/
+backups/
+reports/
+logs/
+.pytest_cache/
+*.log
 
 # IDE
 .vscode/
