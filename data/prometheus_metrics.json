@@ -1,0 +1,1978 @@
+{
+  "pod_cpu_usage": [],
+  "pod_memory_usage": [],
+  "pod_restarts": [
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "kube-apiserver",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "kube-apiserver-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "a29b23fb-9cb6-4c3c-ac89-4e65de74f6e4"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "coredns",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "coredns-7d764666f9-7nw26",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "69bbba0b-ac8d-4d63-aeba-5a0f8bd6b1ec"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "redis",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "pod": "redis-79dc448996-l6j6j",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "d6b2469f-5c2c-4a6e-9664-6ebad5bc7a64"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "nginx",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "pod": "nginx-56c45fd5ff-nbzkl",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "16a56082-09f8-41d3-a905-d52de14a5bc6"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "9c8bf081-8d73-4855-b83e-f2f6360fc080"
+      },
+      "value": [
+        1789469393.837,
+        "4"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "node-exporter",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "ae166de8-6f53-46c3-821d-fe32553e2019"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "storage-provisioner",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "storage-provisioner",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dd8e49a1-23e8-46db-8b2a-178d4f80fc1a"
+      },
+      "value": [
+        1789469393.837,
+        "4"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "etcd",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "etcd-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "662d3c74-d44f-4d44-9e3f-8b506178b103"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "kube-proxy",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "kube-proxy-ccd2n",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b1023ed5-a054-4478-8835-423dc8a1089e"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "kube-prometheus-stack",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b0e96777-4aeb-4a62-a4b7-43010b69ea69"
+      },
+      "value": [
+        1789469393.837,
+        "4"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "kube-controller-manager",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "kube-controller-manager-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "350c70e0-e433-4a92-a652-b85e1b48ce69"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "grafana",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "grafana-sc-dashboard",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "grafana-sc-datasources",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "memory-hog",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "pod": "memory-hog",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dc83fde6-5ce4-4b08-b7fd-a9d26fccbdce"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "config-reloader",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "prometheus",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "kube-scheduler",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "pod": "kube-scheduler-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "f512e313-e5a5-4647-8460-6677acdb28e9"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "alertmanager",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_container_status_restarts_total",
+        "container": "config-reloader",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.837,
+        "2"
+      ]
+    }
+  ],
+  "pod_status": [
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "kube-apiserver-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "a29b23fb-9cb6-4c3c-ac89-4e65de74f6e4"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "kube-apiserver-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "a29b23fb-9cb6-4c3c-ac89-4e65de74f6e4"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "kube-apiserver-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "a29b23fb-9cb6-4c3c-ac89-4e65de74f6e4"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "kube-apiserver-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "a29b23fb-9cb6-4c3c-ac89-4e65de74f6e4"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "kube-apiserver-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "a29b23fb-9cb6-4c3c-ac89-4e65de74f6e4"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "coredns-7d764666f9-7nw26",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "69bbba0b-ac8d-4d63-aeba-5a0f8bd6b1ec"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "coredns-7d764666f9-7nw26",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "69bbba0b-ac8d-4d63-aeba-5a0f8bd6b1ec"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "coredns-7d764666f9-7nw26",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "69bbba0b-ac8d-4d63-aeba-5a0f8bd6b1ec"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "coredns-7d764666f9-7nw26",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "69bbba0b-ac8d-4d63-aeba-5a0f8bd6b1ec"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "coredns-7d764666f9-7nw26",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "69bbba0b-ac8d-4d63-aeba-5a0f8bd6b1ec"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Pending",
+        "pod": "redis-79dc448996-l6j6j",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "d6b2469f-5c2c-4a6e-9664-6ebad5bc7a64"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Succeeded",
+        "pod": "redis-79dc448996-l6j6j",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "d6b2469f-5c2c-4a6e-9664-6ebad5bc7a64"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Failed",
+        "pod": "redis-79dc448996-l6j6j",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "d6b2469f-5c2c-4a6e-9664-6ebad5bc7a64"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Unknown",
+        "pod": "redis-79dc448996-l6j6j",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "d6b2469f-5c2c-4a6e-9664-6ebad5bc7a64"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Running",
+        "pod": "redis-79dc448996-l6j6j",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "d6b2469f-5c2c-4a6e-9664-6ebad5bc7a64"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Pending",
+        "pod": "nginx-56c45fd5ff-nbzkl",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "16a56082-09f8-41d3-a905-d52de14a5bc6"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Succeeded",
+        "pod": "nginx-56c45fd5ff-nbzkl",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "16a56082-09f8-41d3-a905-d52de14a5bc6"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Failed",
+        "pod": "nginx-56c45fd5ff-nbzkl",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "16a56082-09f8-41d3-a905-d52de14a5bc6"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Unknown",
+        "pod": "nginx-56c45fd5ff-nbzkl",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "16a56082-09f8-41d3-a905-d52de14a5bc6"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Running",
+        "pod": "nginx-56c45fd5ff-nbzkl",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "16a56082-09f8-41d3-a905-d52de14a5bc6"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Pending",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "9c8bf081-8d73-4855-b83e-f2f6360fc080"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Succeeded",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "9c8bf081-8d73-4855-b83e-f2f6360fc080"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Failed",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "9c8bf081-8d73-4855-b83e-f2f6360fc080"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Unknown",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "9c8bf081-8d73-4855-b83e-f2f6360fc080"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Running",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "9c8bf081-8d73-4855-b83e-f2f6360fc080"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Pending",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "ae166de8-6f53-46c3-821d-fe32553e2019"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Succeeded",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "ae166de8-6f53-46c3-821d-fe32553e2019"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Failed",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "ae166de8-6f53-46c3-821d-fe32553e2019"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Unknown",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "ae166de8-6f53-46c3-821d-fe32553e2019"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Running",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "ae166de8-6f53-46c3-821d-fe32553e2019"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "storage-provisioner",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dd8e49a1-23e8-46db-8b2a-178d4f80fc1a"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "storage-provisioner",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dd8e49a1-23e8-46db-8b2a-178d4f80fc1a"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "storage-provisioner",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dd8e49a1-23e8-46db-8b2a-178d4f80fc1a"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "storage-provisioner",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dd8e49a1-23e8-46db-8b2a-178d4f80fc1a"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "storage-provisioner",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dd8e49a1-23e8-46db-8b2a-178d4f80fc1a"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "etcd-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "662d3c74-d44f-4d44-9e3f-8b506178b103"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "etcd-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "662d3c74-d44f-4d44-9e3f-8b506178b103"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "etcd-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "662d3c74-d44f-4d44-9e3f-8b506178b103"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "etcd-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "662d3c74-d44f-4d44-9e3f-8b506178b103"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "etcd-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "662d3c74-d44f-4d44-9e3f-8b506178b103"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "kube-proxy-ccd2n",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b1023ed5-a054-4478-8835-423dc8a1089e"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "kube-proxy-ccd2n",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b1023ed5-a054-4478-8835-423dc8a1089e"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "kube-proxy-ccd2n",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b1023ed5-a054-4478-8835-423dc8a1089e"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "kube-proxy-ccd2n",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b1023ed5-a054-4478-8835-423dc8a1089e"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "kube-proxy-ccd2n",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b1023ed5-a054-4478-8835-423dc8a1089e"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Pending",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b0e96777-4aeb-4a62-a4b7-43010b69ea69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Succeeded",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b0e96777-4aeb-4a62-a4b7-43010b69ea69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Failed",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b0e96777-4aeb-4a62-a4b7-43010b69ea69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Unknown",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b0e96777-4aeb-4a62-a4b7-43010b69ea69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Running",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "b0e96777-4aeb-4a62-a4b7-43010b69ea69"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "kube-controller-manager-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "350c70e0-e433-4a92-a652-b85e1b48ce69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "kube-controller-manager-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "350c70e0-e433-4a92-a652-b85e1b48ce69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "kube-controller-manager-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "350c70e0-e433-4a92-a652-b85e1b48ce69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "kube-controller-manager-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "350c70e0-e433-4a92-a652-b85e1b48ce69"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "kube-controller-manager-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "350c70e0-e433-4a92-a652-b85e1b48ce69"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Pending",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Succeeded",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Failed",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Unknown",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Running",
+        "pod": "prometheus-grafana-67b6675995-nmtsk",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "365f791e-0bcd-4af6-9653-ad1dc5be2aeb"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Pending",
+        "pod": "memory-hog",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dc83fde6-5ce4-4b08-b7fd-a9d26fccbdce"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Succeeded",
+        "pod": "memory-hog",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dc83fde6-5ce4-4b08-b7fd-a9d26fccbdce"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Failed",
+        "pod": "memory-hog",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dc83fde6-5ce4-4b08-b7fd-a9d26fccbdce"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Unknown",
+        "pod": "memory-hog",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dc83fde6-5ce4-4b08-b7fd-a9d26fccbdce"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "demo",
+        "phase": "Running",
+        "pod": "memory-hog",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "dc83fde6-5ce4-4b08-b7fd-a9d26fccbdce"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Pending",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Succeeded",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Failed",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Unknown",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Running",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "5fb55662-6470-4ec9-9556-4850924c059c"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Pending",
+        "pod": "kube-scheduler-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "f512e313-e5a5-4647-8460-6677acdb28e9"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Succeeded",
+        "pod": "kube-scheduler-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "f512e313-e5a5-4647-8460-6677acdb28e9"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Failed",
+        "pod": "kube-scheduler-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "f512e313-e5a5-4647-8460-6677acdb28e9"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Unknown",
+        "pod": "kube-scheduler-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "f512e313-e5a5-4647-8460-6677acdb28e9"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "kube-system",
+        "phase": "Running",
+        "pod": "kube-scheduler-minikube",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "f512e313-e5a5-4647-8460-6677acdb28e9"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Pending",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Succeeded",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Failed",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Unknown",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.848,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "kube_pod_status_phase",
+        "container": "kube-state-metrics",
+        "endpoint": "http",
+        "instance": "10.244.0.28:8080",
+        "job": "kube-state-metrics",
+        "namespace": "monitoring",
+        "phase": "Running",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0",
+        "service": "prometheus-kube-state-metrics",
+        "uid": "00e8bec1-80e2-4566-9fb7-dfee7e695930"
+      },
+      "value": [
+        1789469393.848,
+        "1"
+      ]
+    }
+  ],
+  "node_cpu_usage": [
+    {
+      "metric": {
+        "instance": "192.168.49.2:9100"
+      },
+      "value": [
+        1789469393.857,
+        "1.2067586186462018"
+      ]
+    }
+  ],
+  "node_memory_usage": [
+    {
+      "metric": {
+        "container": "node-exporter",
+        "endpoint": "http-metrics",
+        "instance": "192.168.49.2:9100",
+        "job": "node-exporter",
+        "namespace": "monitoring",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf",
+        "service": "prometheus-prometheus-node-exporter"
+      },
+      "value": [
+        1789469393.867,
+        "0.619769568649996"
+      ]
+    }
+  ],
+  "container_count": [
+    {
+      "metric": {
+        "namespace": "demo",
+        "pod": "nginx-56c45fd5ff-nbzkl"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "monitoring",
+        "pod": "prometheus-grafana-67b6675995-nmtsk"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "monitoring",
+        "pod": "prometheus-prometheus-kube-prometheus-prometheus-0"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "monitoring",
+        "pod": "prometheus-kube-state-metrics-8466c684bc-zmdmt"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "monitoring",
+        "pod": "prometheus-prometheus-node-exporter-6q4nf"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "monitoring",
+        "pod": "prometheus-kube-prometheus-operator-666bff8d55-vt6cs"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "kube-proxy-ccd2n"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "demo",
+        "pod": "redis-79dc448996-l6j6j"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "demo",
+        "pod": "memory-hog"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "storage-provisioner"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "monitoring",
+        "pod": "alertmanager-prometheus-kube-prometheus-alertmanager-0"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "kube-scheduler-minikube"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "etcd-minikube"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "coredns-7d764666f9-7nw26"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "kube-controller-manager-minikube"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "namespace": "kube-system",
+        "pod": "kube-apiserver-minikube"
+      },
+      "value": [
+        1789469393.877,
+        "1"
+      ]
+    }
+  ]
+}
