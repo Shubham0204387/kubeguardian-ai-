@@ -1,0 +1,50 @@
+1. Setup (Before Meeting)
+# Terminal 1 - Main
+cd ~/Desktop/kubeguardian-ai
+source venv311/bin/activate
+
+# Terminal 2 - Prometheus
+kubectl port-forward -n monitoring svc/prometheus-kube-prometheus-prometheus 9090:9090
+
+# Terminal 3 - Grafana
+kubectl port-forward -n monitoring svc/prometheus-grafana 3000:80
+
+
+
+
+
+2. Demo Commands (In Order)
+
+# Step 1-2: Cluster status
+minikube status
+kubectl get nodes
+kubectl get pods -n demo
+
+# Step 5: Data Collection
+cd ~/Desktop/kubeguardian-ai/src/data_collector
+python k8s_connector.py
+
+# Step 6: Show files
+cd ~/Desktop/kubeguardian-ai
+ls -lh data/
+
+# Step 8-9: Security
+cd ~/Desktop/kubeguardian-ai/src/security_scanner
+python misconfig_detector.py
+python security_reporter.py
+
+# Step 10-11: AI RCA
+cd ~/Desktop/kubeguardian-ai/src/rca_engine
+python rca_engine.py
+
+
+
+
+
+
+3. Neo4j Queries (In Browser)
+
+MATCH (n) RETURN count(n) AS total_nodes
+MATCH ()-[r]->() RETURN count(r) AS total_relationships
+MATCH (n) RETURN labels(n)[0] AS type, count(*) AS count ORDER BY type
+MATCH (n)-[r]->(m) RETURN n, r, m LIMIT 50
