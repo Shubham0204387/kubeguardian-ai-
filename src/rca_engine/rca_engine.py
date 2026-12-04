@@ -278,7 +278,7 @@ if __name__ == "__main__":
     engine = RCAEngine()
 
     # Test on a specific pod
-    result = engine.analyze_pod("nginx-56c45fd5ff-nbzkl", "demo")
+    result = engine.analyze_pod("oom-demo", "demo")
 
     print("\n" + "=" * 60)
     print("📊 RCA RESULT")

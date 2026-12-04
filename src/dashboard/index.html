@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KubeGuardian AI - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         AUTH GUARD - Redirect to login if not authenticated
+         ============================================================ -->
+    <script>
+        (function() {
+            const token = localStorage.getItem("kubeguardian_token") || 
+                          sessionStorage.getItem("kubeguardian_token");
+            if (!token) {
+                window.location.href = "/login";
+            }
+        })();
+    </script>
+
+    <div class="app-container">
+
+        <!-- ============================================================
+             SIDEBAR
+             ============================================================ -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fas fa-shield-halved"></i>
+                <div>
+                    <h2>KubeGuardian AI</h2>
+                    <p>Secure • Monitor • Diagnose</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <a class="nav-item active" data-page="overview" onclick="navigateTo('overview')">
+                        <i class="fas fa-gauge-high"></i>
+                        <span>Dashboard</span>
+                    </a>
+                    <a class="nav-item" data-page="cluster" onclick="navigateTo('cluster')">
+                        <i class="fas fa-cubes"></i>
+                        <span>Cluster</span>
+                    </a>
+                    <a class="nav-item" data-page="nodes" onclick="navigateTo('nodes')">
+                        <i class="fas fa-server"></i>
+                        <span>Nodes</span>
+                    </a>
+                    <a class="nav-item" data-page="pods" onclick="navigateTo('pods')">
+                        <i class="fas fa-cube"></i>
+                        <span>Pods</span>
+                    </a>
+                    <a class="nav-item" data-page="deployments" onclick="navigateTo('deployments')">
+                        <i class="fas fa-layer-group"></i>
+                        <span>Deployments</span>
+                    </a>
+                    <a class="nav-item" data-page="services" onclick="navigateTo('services')">
+                        <i class="fas fa-network-wired"></i>
+                        <span>Services</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Operations</div>
+                    <a class="nav-item" data-page="incidents" onclick="navigateTo('incidents')">
+                        <i class="fas fa-triangle-exclamation"></i>
+                        <span>Incidents</span>
+                        <span class="badge badge-danger" id="sidebar-incident-badge">0</span>
+                    </a>
+                    <a class="nav-item" data-page="security" onclick="navigateTo('security')">
+                        <i class="fas fa-shield-virus"></i>
+                        <span>Security</span>
+                    </a>
+                    <a class="nav-item" data-page="logs" onclick="navigateTo('logs')">
+                        <i class="fas fa-file-lines"></i>
+                        <span>Logs</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">AI & Automation</div>
+                    <a class="nav-item" data-page="ai-assistant" onclick="navigateTo('ai-assistant')">
+                        <i class="fas fa-robot"></i>
+                        <span>AI Assistant</span>
+                    </a>
+                    <a class="nav-item" data-page="remediation" onclick="navigateTo('remediation')">
+                        <i class="fas fa-wrench"></i>
+                        <span>Remediation</span>
+                    </a>
+                    <a class="nav-item" data-page="graph" onclick="navigateTo('graph')">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>Knowledge Graph</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">System</div>
+                    <a class="nav-item" data-page="reports" onclick="navigateTo('reports')">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Reports</span>
+                    </a>
+                    <a class="nav-item" data-page="settings" onclick="navigateTo('settings')">
+                        <i class="fas fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- ============================================================
+             MAIN CONTENT
+             ============================================================ -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="header">
+                <div class="header-left">
+                    <div class="header-search">
+                        <i class="fas fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search resources, incidents...">
+                    </div>
+                </div>
+                <div class="header-right">
+                    <div class="live-clock">
+                        <span class="live-dot"></span>
+                        <span id="live-time">--:--:--</span>
+                    </div>
+                    <div class="header-icon" title="Refresh" onclick="refreshAll()">
+                        <i class="fas fa-rotate"></i>
+                    </div>
+                    <div class="header-icon" title="Notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="dot"></span>
+                    </div>
+
+                    <!-- ============================================================
+                         USER MENU (Phase 7G)
+                         ============================================================ -->
+                    <div class="header-user" onclick="toggleUserMenu(event)">
+                        <div class="header-user-avatar" id="user-avatar">U</div>
+                        <span class="header-user-name" id="user-name">User</span>
+                        <i class="fas fa-chevron-down" style="font-size: 10px; color: var(--text-muted);"></i>
+
+                        <!-- User Dropdown -->
+                        <div id="user-dropdown" class="user-dropdown" style="display: none;">
+                            <div class="user-dropdown-header">
+                                <div class="user-dropdown-avatar" id="dropdown-avatar">U</div>
+                                <div>
+                                    <div class="user-dropdown-name" id="dropdown-name">User</div>
+                                    <div class="user-dropdown-email" id="dropdown-email">user@kubeguardian.ai</div>
+                                    <div class="user-dropdown-role" id="dropdown-role">Viewer</div>
+                                </div>
+                            </div>
+                            <div class="user-dropdown-divider"></div>
+                            <a class="user-dropdown-item" onclick="navigateTo('settings')">
+                                <i class="fas fa-gear"></i> Settings
+                            </a>
+                            <a class="user-dropdown-item" onclick="navigateTo('settings')">
+                                <i class="fas fa-user"></i> Profile
+                            </a>
+                            <div class="user-dropdown-divider"></div>
+                            <a class="user-dropdown-item danger" onclick="logoutUser()">
+                                <i class="fas fa-right-from-bracket"></i> Logout
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- PAGE CONTENT -->
+            <div class="page-content" id="page-content">
+                <!-- Content will be loaded dynamically -->
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- AI Chat Widget -->
+    <button class="chat-fab" id="chat-fab" onclick="toggleChat()" title="Ask KubeGuardian AI">
+        <i class="fas fa-robot"></i>
+        <span class="notification-dot"></span>
+    </button>
+
+    <div class="chat-window hidden" id="chat-window">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="chat-header-text">
+                    <h3>KubeGuardian AI</h3>
+                    <p>Online</p>
+                </div>
+            </div>
+            <button class="chat-close-btn" onclick="toggleChat()" title="Close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Messages -->
+        <div class="chat-messages" id="chat-messages">
+            <div class="chat-welcome">
+                <div class="chat-welcome-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h4>Hi! I'm KubeGuardian AI</h4>
+                <p>Ask me anything about your Kubernetes cluster.</p>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="chat-quick-actions" id="chat-quick-actions">
+            <button class="chat-quick-btn" onclick="sendQuickAction('What is the cluster health?')">Cluster Health</button>
+            <button class="chat-quick-btn" onclick="sendQuickAction('Are there any failing pods?')">Failing Pods</button>
+            <button class="chat-quick-btn" onclick="sendQuickAction('What is the security score?')">Security Score</button>
+            <button class="chat-quick-btn" onclick="sendQuickAction('Show me recent incidents')">Recent Incidents</button>
+        </div>
+
+        <!-- Input -->
+        <div class="chat-input-area">
+            <textarea 
+                class="chat-input" 
+                id="chat-input" 
+                placeholder="Ask a question..." 
+                rows="1"
+                onkeydown="handleChatKeydown(event)"
+                oninput="autoResizeChatInput(this)"
+            ></textarea>
+            <button class="chat-send-btn" id="chat-send-btn" onclick="sendChatMessage()" title="Send">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
